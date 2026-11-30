@@ -1,0 +1,69 @@
+{
+  "origin": "https://mobilerepairnearme.pages.dev",
+  "siteName": "Mobile Repair Shops Near Me",
+  "slug": "phone-repair-and-data-privacy-checklist",
+  "categoryLabel": "mobile repair shop",
+  "kicker": "Phone repair and data safety",
+  "title": "Choosing a Mobile Repair Shop: Repair Estimates, Parts, Warranty and Data Privacy",
+  "description": "Prepare for a phone repair with checks for diagnostics, repair estimates, replacement parts, warranty, backups and personal-data protection.",
+  "intro": "A convenient repair shop should explain the fault, proposed repair, part quality, cost and data-handling process before work begins. Protect your information first, then compare the repair scope and warranty rather than choosing only by the lowest quote.",
+  "guideCardTitle": "Mobile repair guide: estimates, parts and data privacy",
+  "guideCardDescription": "Use a repair checklist to protect your data and understand parts, costs and warranty.",
+  "sections": [
+    {
+      "heading": "Back up and protect personal data",
+      "body": "Before handing over a phone, back up important photos and files, confirm you can access your account recovery methods and remove or secure sensitive information where practical. Ask the technician whether the repair requires unlocking the device, resetting it or accessing personal files. Do not disclose account passwords or one-time codes unless an official process specifically requires them; a repair shop should explain why access is needed.",
+      "points": [
+        "Back up important data and confirm the backup can be restored.",
+        "Remove SIM and memory cards when the repair does not require them.",
+        "Use the device's repair or maintenance mode if supported.",
+        "Record the device condition and accessories handed over."
+      ]
+    },
+    {
+      "heading": "Ask for a diagnosis and written estimate",
+      "body": "Describe the symptoms and when they started. A screen issue, charging fault, battery problem, liquid damage and software fault can have different causes. Ask the shop to explain diagnostic fees, part source, labour, expected completion time and whether the estimate may change after opening the device. Approve additional work before it is performed.",
+      "points": [
+        "Ask for the diagnosis before authorising a part replacement.",
+        "Confirm whether parts are original, service-pack, compatible or refurbished.",
+        "Request a written estimate and repair receipt.",
+        "Ask whether the original part will be returned where possible."
+      ]
+    },
+    {
+      "heading": "Test the repair and confirm warranty terms",
+      "body": "When collecting the phone, test the repaired function, buttons, cameras, speakers, microphones, charging and connectivity where relevant. Check for new marks and confirm that water-resistance claims are not assumed after opening the device. Ask for the warranty period, exclusions and what to do if the same fault returns.",
+      "points": [
+        "Check the device condition before leaving the shop.",
+        "Test the exact feature that was repaired.",
+        "Keep the invoice, part details and warranty contact.",
+        "Ask how the repair affects manufacturer support or water resistance."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should I give my phone password to a repair shop?",
+      "a": "Avoid sharing account passwords or OTPs. Ask whether the repair can be completed without unlocking the device or use a supported repair mode; require a clear explanation if access is necessary."
+    },
+    {
+      "q": "How do I compare original and compatible replacement parts?",
+      "a": "Ask the technician to identify the part type, source, warranty and expected performance. Get the information and price in writing before approving the repair."
+    },
+    {
+      "q": "Will a phone repair erase my data?",
+      "a": "Some repairs or software procedures can involve resets or data loss. Back up first and ask the shop whether the proposed process affects data."
+    },
+    {
+      "q": "What should I test after a screen or battery replacement?",
+      "a": "Test the repaired function plus touch response, brightness, charging, cameras, speakers, microphones and connectivity as relevant. Check the device condition and keep the repair receipt."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Department of Consumer Affairs",
+      "url": "https://consumeraffairs.nic.in/",
+      "note": "Consumer rights and grievance information for service purchases."
+    }
+  ]
+}
