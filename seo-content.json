@@ -65,5 +65,66 @@
       "url": "https://consumeraffairs.nic.in/",
       "note": "Consumer rights and grievance information for service purchases."
     }
+  ],
+  "dateModified": "2026-12-01",
+  "relatedGuides": [
+    {
+      "slug": "phone-repair-diagnosis-parts-warranty-and-data-privacy",
+      "kicker": "Practical planning guide",
+      "categoryLabel": "mobile repair shop",
+      "title": "Choosing a Phone Repair Shop: Diagnosis, Parts, Warranty and Data Privacy",
+      "description": "A practical checklist for mobile repairs covering diagnosis, part quality, repair costs, warranty, backups and protection of personal data.",
+      "intro": "A nearby phone-repair listing helps you find a shop, but it does not verify technician skill, part quality or data-handling practices. Ask for a diagnosis and estimate, protect your accounts and agree on the repair and warranty terms before handing over the device.",
+      "sections": [
+        {
+          "heading": "Describe the fault and compare repair options",
+          "body": "Explain when the issue began, any recent impact or liquid exposure and what you have already tried. Ask whether diagnosis is free or chargeable and whether a repair can affect water resistance, fingerprint sensors or other features. For expensive devices, compare an authorised service option with an independent shop.",
+          "points": [
+            "Describe the fault and any recent damage or symptoms.",
+            "Ask which component is likely to be replaced and why.",
+            "Compare repair options and possible feature or warranty impacts."
+          ]
+        },
+        {
+          "heading": "Protect accounts and personal data",
+          "body": "Back up important data before repair where possible and remove payment cards or sensitive access when appropriate. Ask whether the technician needs the device unlocked and why. Never share account passwords or one-time codes unnecessarily, and use the manufacturer's repair or security mode when supported.",
+          "points": [
+            "Back up important data before handing over the phone.",
+            "Ask why any unlock access is needed and limit access where possible.",
+            "Never share OTPs or account passwords with a repair shop."
+          ]
+        },
+        {
+          "heading": "Confirm parts, price and warranty",
+          "body": "Ask whether replacement parts are original, manufacturer-approved, refurbished or third-party, and whether the price includes labour. Request written warranty terms for the part and workmanship. Test the repaired function before leaving and keep the invoice in case the issue returns.",
+          "points": [
+            "Confirm the part type and total price before authorising work.",
+            "Get warranty coverage and exclusions in writing.",
+            "Test the repaired feature and keep the receipt."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Should I give a repair shop my phone password?",
+          "a": "Avoid sharing passwords or OTPs. Ask why access is needed, back up data and use available repair or security modes."
+        },
+        {
+          "q": "Are third-party phone parts always the same as original parts?",
+          "a": "No. Quality, compatibility and warranty may differ. Ask the shop to identify the part type before authorising repair."
+        },
+        {
+          "q": "What should I check after a phone repair?",
+          "a": "Test the repaired feature, charging, buttons and other affected functions, then keep the invoice and written warranty terms."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Department of Consumer Affairs",
+          "url": "https://consumeraffairs.nic.in/",
+          "note": "Consumer rights and grievance information for service purchases."
+        }
+      ]
+    }
   ]
 }
